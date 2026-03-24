@@ -72,4 +72,16 @@ public class RecipesController : ControllerBase {
         _logger.LogInformation("DELETE Api {Name} - deleted recipe", name);
         return NoContent();
     }
+
+    [HttpGet("details/{name}")]
+    public async Task<IActionResult> GetMoreDetails(string name) {
+        var details = await _service.GetRecipeMoreDetailsAsync(name);
+        if (details == null) {
+            _logger.LogInformation("GET Api- recipe not found");
+            return NotFound("Recipe not found");
+        }
+
+        _logger.LogInformation("GET Api {Name} - returned recipe with {NumIngredients} ingredients and {NumSteps} steps", name, details.Ingredients.Count, details.Instructions.Count);
+        return Ok(details);
+    }
 }

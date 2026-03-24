@@ -17,6 +17,7 @@ public record RecipeDto(
     List<string> Instructions
 );
 public record RecipeDetailsDto(List<string> Ingredients, int NumberOfSteps);
+public record RecipeMoreDetailsDto(List<string> Ingredients, List<string> Instructions);
 
 public interface IRecipeRepository {
     Task<IEnumerable<Recipe>> GetAllAsync();
@@ -26,6 +27,7 @@ public interface IRecipeRepository {
 public interface IRecipeService {
     Task<IEnumerable<string>> GetRecipeNamesAsync();
     Task<RecipeDetailsDto?> GetRecipeDetailsAsync(string name);
+    Task<RecipeMoreDetailsDto?> GetRecipeMoreDetailsAsync(string name);
     Task<bool> AddRecipeAsync(RecipeDto dto);
     Task<bool> UpdateRecipeAsync(string name, RecipeDto dto);
     Task<bool> DeleteRecipeAsync(string name);

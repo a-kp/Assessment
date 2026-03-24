@@ -24,6 +24,18 @@ public class RecipeService : IRecipeService {
             recipe.Instructions.Count
         );
     }
+    public async Task<RecipeMoreDetailsDto?> GetRecipeMoreDetailsAsync(string name)
+    {
+            var recipe = (await _repository.GetAllAsync())
+            .FirstOrDefault(r => r.Name.Equals(name, StringComparison.OrdinalIgnoreCase));
+
+        if (recipe == null) return null;
+
+        return new RecipeMoreDetailsDto(
+            recipe.Ingredients,
+            recipe.Instructions
+        );
+    }
 
     public async Task<bool> AddRecipeAsync(RecipeDto dto) {
         var recipes = (await _repository.GetAllAsync()).ToList();
