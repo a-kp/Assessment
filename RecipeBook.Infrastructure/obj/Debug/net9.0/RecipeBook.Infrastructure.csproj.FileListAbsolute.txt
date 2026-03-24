@@ -1,0 +1,17 @@
+C:\Source\RecipeBook\RecipeBook.Infrastructure\obj\Debug\net9.0\RecipeBook.Infrastructure.csproj.AssemblyReference.cache
+C:\Source\RecipeBook\RecipeBook.Infrastructure\obj\Debug\net9.0\RecipeBook.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Source\RecipeBook\RecipeBook.Infrastructure\obj\Debug\net9.0\RecipeBook.Infrastructure.AssemblyInfoInputs.cache
+C:\Source\RecipeBook\RecipeBook.Infrastructure\obj\Debug\net9.0\RecipeBook.Infrastructure.AssemblyInfo.cs
+C:\Source\RecipeBook\RecipeBook.Infrastructure\obj\Debug\net9.0\RecipeBook.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Source\RecipeBook\RecipeBook.Infrastructure\bin\Debug\net9.0\RecipeBook.Infrastructure.deps.json
+C:\Source\RecipeBook\RecipeBook.Infrastructure\bin\Debug\net9.0\RecipeBook.Infrastructure.dll
+C:\Source\RecipeBook\RecipeBook.Infrastructure\bin\Debug\net9.0\RecipeBook.Infrastructure.pdb
+C:\Source\RecipeBook\RecipeBook.Infrastructure\bin\Debug\net9.0\RecipeBook.Application.dll
+C:\Source\RecipeBook\RecipeBook.Infrastructure\bin\Debug\net9.0\RecipeBook.Domain.dll
+C:\Source\RecipeBook\RecipeBook.Infrastructure\bin\Debug\net9.0\RecipeBook.Application.pdb
+C:\Source\RecipeBook\RecipeBook.Infrastructure\bin\Debug\net9.0\RecipeBook.Domain.pdb
+C:\Source\RecipeBook\RecipeBook.Infrastructure\obj\Debug\net9.0\RecipeBo.B6247778.Up2Date
+C:\Source\RecipeBook\RecipeBook.Infrastructure\obj\Debug\net9.0\RecipeBook.Infrastructure.dll
+C:\Source\RecipeBook\RecipeBook.Infrastructure\obj\Debug\net9.0\refint\RecipeBook.Infrastructure.dll
+C:\Source\RecipeBook\RecipeBook.Infrastructure\obj\Debug\net9.0\RecipeBook.Infrastructure.pdb
+C:\Source\RecipeBook\RecipeBook.Infrastructure\obj\Debug\net9.0\ref\RecipeBook.Infrastructure.dll

@@ -1,0 +1,11 @@
+C:\Source\RecipeBook\RecipeBook.Domain\obj\Debug\net9.0\RecipeBook.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Source\RecipeBook\RecipeBook.Domain\obj\Debug\net9.0\RecipeBook.Domain.AssemblyInfoInputs.cache
+C:\Source\RecipeBook\RecipeBook.Domain\obj\Debug\net9.0\RecipeBook.Domain.AssemblyInfo.cs
+C:\Source\RecipeBook\RecipeBook.Domain\obj\Debug\net9.0\RecipeBook.Domain.csproj.CoreCompileInputs.cache
+C:\Source\RecipeBook\RecipeBook.Domain\bin\Debug\net9.0\RecipeBook.Domain.deps.json
+C:\Source\RecipeBook\RecipeBook.Domain\bin\Debug\net9.0\RecipeBook.Domain.dll
+C:\Source\RecipeBook\RecipeBook.Domain\bin\Debug\net9.0\RecipeBook.Domain.pdb
+C:\Source\RecipeBook\RecipeBook.Domain\obj\Debug\net9.0\RecipeBook.Domain.dll
+C:\Source\RecipeBook\RecipeBook.Domain\obj\Debug\net9.0\refint\RecipeBook.Domain.dll
+C:\Source\RecipeBook\RecipeBook.Domain\obj\Debug\net9.0\RecipeBook.Domain.pdb
+C:\Source\RecipeBook\RecipeBook.Domain\obj\Debug\net9.0\ref\RecipeBook.Domain.dll
