@@ -7,9 +7,7 @@ builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
-
-builder.Services.AddScoped<IRecipeRepository>(sp =>
-    new RecipeRepository(Path.Combine(builder.Environment.ContentRootPath, "Data", "data.json")));
+builder.Services.AddScoped<IRecipeRepository, RecipeRepository>();
 builder.Services.AddScoped<IRecipeService, RecipeService>();
 
 var app = builder.Build();

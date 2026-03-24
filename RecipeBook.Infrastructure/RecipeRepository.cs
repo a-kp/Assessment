@@ -1,13 +1,16 @@
 ﻿using System.Text.Json;
 using RecipeBook.Domain;
 using RecipeBook.Application;
+using Microsoft.Extensions.Hosting;
 
 namespace RecipeBook.Infrastructure;
 
 public class RecipeRepository : IRecipeRepository {
-    private readonly string _filePath;
-    public RecipeRepository(string filePath) {
-        _filePath = filePath;
+private readonly string _filePath;
+public RecipeRepository(IHostEnvironment env)
+    {
+        // The repository figures out its own path using the injected environment
+        _filePath = Path.Combine(env.ContentRootPath, "Data", "data.json");
     }
 
     public async Task<IEnumerable<Recipe>> GetAllAsync() {
