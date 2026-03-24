@@ -9,7 +9,6 @@ public class RecipeRepository : IRecipeRepository {
 private readonly string _filePath;
 public RecipeRepository(IHostEnvironment env)
     {
-        // The repository figures out its own path using the injected environment
         _filePath = Path.Combine(env.ContentRootPath, "Data", "data.json");
     }
 
@@ -27,4 +26,4 @@ public RecipeRepository(IHostEnvironment env)
     }
 }
 
-public class RecipeRoot { public List<Recipe> Recipes { get; set; } = new(); }
+public class RecipeRoot { public List<Recipe> Recipes { get; set; } = []; }

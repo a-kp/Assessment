@@ -10,7 +10,6 @@ public sealed class NotNullOrEmptyItemsAttribute : ValidationAttribute
     {
         if (value is not IEnumerable<string> collection)
         {
-            // Let [Required] or other attributes handle null / wrong type.
             return ValidationResult.Success;
         }
 
