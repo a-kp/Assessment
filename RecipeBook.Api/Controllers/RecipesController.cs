@@ -26,7 +26,7 @@ public class RecipesController : ControllerBase {
     public async Task<IActionResult> GetDetails(string name) {
         var details = await _service.GetRecipeDetailsAsync(name);
         if (details == null) {
-            _logger.LogInformation("GET Api- recipe not found", name);
+            _logger.LogInformation("GET Api- recipe not found");
             return NotFound("Recipe not found");
         }
 
